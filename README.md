@@ -1,2 +1,2 @@
 # Traffic-Lights-C
-changes something
+This is a simple program for labworks from F28HS Hardware-Software Interface course.
